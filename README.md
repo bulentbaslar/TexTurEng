@@ -11,7 +11,7 @@ translates as well: speak Turkish and get English, or speak English and get Turk
 Everything can run on your own PC (private, free, works offline), or in the cloud for
 computers without a strong graphics card.
 
-Build and construct by **Bulent Baslar & Claude Code** · MIT License
+Built and constructed by **Bulent Baslar & Claude Code** · MIT License
 
 ## Features
 
